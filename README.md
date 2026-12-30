@@ -55,3 +55,7 @@ It checks accessibility, performance, theming and how the page behaves at differ
 
 - [`SKILL.md`](SKILL.md): the skill itself. It's plain English, so you can read it too.
 - [`references/prose-to-visual.md`](references/prose-to-visual.md): ways to turn a wall of text into something you can see.
+
+## License
+
+[MIT](LICENSE). Use it, change it, share it.

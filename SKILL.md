@@ -1,6 +1,6 @@
 ---
 name: frontend-designt
-version: "2.7"
+version: "2.8"
 description: A frontend/UI design skill. Use for any real UI work — building or revising an interface, dashboards, status displays, interactive/exploratory tools, or deciding whether and how to visualize data. Replaces invoking the generic Anthropic frontend-design skill. Built from audited, verified patterns across real shipped projects, not generic first-project aesthetic-identity advice. Skip it and say so when there's no real visual surface, OR when the specific task holds no open design decision — a fully-specified mechanical edit (apply an already-chosen value, rename a label, fix a broken selector) gains nothing from it. The trigger question is "am I about to make a design judgment?", not "does this task touch UI files."
 ---
 
@@ -74,7 +74,9 @@ every touch, with per-control detail behind hover-or-tap rather than in upfront 
 would a human perceive this faster visually than they could read the sentence that
 says the same thing? If yes, the visual wins by default. This check exists because an
 LLM reads a table or a paragraph for free — that's not true for the person looking at
-the screen, and defaulting to text optimizes for the wrong reader.
+the screen, and defaulting to text optimizes for the wrong reader. Length is not a
+separate axis from legibility: past a threshold a human doesn't read more slowly, they
+stop, so "clear but long" is not a state any audience experiences.
 
 *Textbook name:* Larkin & Simon, "Why a Diagram is (Sometimes) Worth Ten Thousand Words" (1987): a diagram wins when it turns search and inference into perception.
 
